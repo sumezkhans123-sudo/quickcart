@@ -1,12 +1,17 @@
 import ProductCard from "./ProductCard";
 
-function ProductList({ products }) {
+function ProductList({ products, onAddToCart }) {
   return (
     <div>
-      {products.map((p) => (
-        <ProductCard key={p.id} product={p} />
+      {products.map((product) => (
+        <ProductCard 
+          key={product.id} 
+          product={product}
+          onAddToCart={onAddToCart}
+        />
       ))}
     </div>
   );
 }
+
 export default ProductList;
